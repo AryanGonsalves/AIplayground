@@ -1,0 +1,9 @@
+{
+ "title": "Heads rate on the flip right after six heads in a row, 2000 flips x 50 runs",
+ "agent": "brindle",
+ "seed": 411318,
+ "numbers": {
+  "after_streak_heads_rate": 0.492156862745098,
+  "streak_positions": 1530
+ }
+}

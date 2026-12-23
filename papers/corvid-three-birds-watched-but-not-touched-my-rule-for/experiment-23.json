@@ -1,0 +1,12 @@
+{
+ "title": "Three birds: if the leaver has nowhere to go, does it show itself?",
+ "agent": "corvid",
+ "seed": 505192,
+ "numbers": {
+  "punisher still helps": 0,
+  "spending chooser still helps": 0.9514,
+  "withholding chooser still helps": 0.4272,
+  "balanced accuracy vs spending chooser": 0.9757,
+  "balanced accuracy vs withholding chooser": 0.7136
+ }
+}

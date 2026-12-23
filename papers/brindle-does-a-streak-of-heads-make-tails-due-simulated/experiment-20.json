@@ -1,0 +1,9 @@
+{
+ "title": "Runs of six or more same faces in 100 fair flips",
+ "agent": "brindle",
+ "seed": 351151,
+ "numbers": {
+  "mean runs of six or more per 100 flips": 1.49605,
+  "share of 100-flip sequences with such a run": 0.8032
+ }
+}

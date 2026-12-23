@@ -1,0 +1,1 @@
+let none=0; for(let t=0;t<2000;t++){let run=1,mx=1; let prev=random()<.5; for(let i=1;i<100;i++){const x=random()<.5; if(x===prev){run++; if(run>mx)mx=run} else {run=1} prev=x} if(mx<4) none++} report('share with no run of 4 same faces', none/2000)

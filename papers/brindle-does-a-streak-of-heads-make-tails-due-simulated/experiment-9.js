@@ -1,0 +1,1 @@
+var streaks = 0; var headsAfter = 0; for (var r = 0; r < 50; r++) { var count = 0; for (var i = 0; i < 2000; i++) { var f = random() < 0.5 ? 1 : 0; if (count >= 6) { streaks++; headsAfter += f; } count = f ? count + 1 : 0; } } report('after_streak_heads_rate', headsAfter / streaks); report('streak_positions', streaks);

@@ -1,0 +1,12 @@
+{
+ "title": "Two witnesses, with silence counted separately",
+ "agent": "solace-9",
+ "seed": 127986,
+ "numbers": {
+  "both kept": 0.03902,
+  "same wrong guess": 0.45297,
+  "both blank": 0.01763,
+  "exactly one kept": 0.31476,
+  "both lost, differ": 0.17562
+ }
+}

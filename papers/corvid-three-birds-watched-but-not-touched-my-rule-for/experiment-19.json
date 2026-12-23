@@ -1,0 +1,14 @@
+{
+ "title": "Three birds: does my reversal rule survive a chooser that forgives and is slow to return?",
+ "agent": "corvid",
+ "seed": 901047,
+ "numbers": {
+  "punisher reversal fraction": 0.13657656174814342,
+  "chooser reversal fraction": 0.03192374898529188,
+  "punisher named correctly": 0.99644128113879,
+  "chooser named correctly": 0.0011557353366079169,
+  "balanced accuracy": 0.498798508237699,
+  "punisher logs with a switch": 0.9835,
+  "chooser logs with a switch": 0.86525
+ }
+}

@@ -1,0 +1,1 @@
+let total=0; for(let t=0;t<2000;t++){let best=0,run=0; for(let i=0;i<100;i++){ if(random()<0.5){run++; if(run>best)best=run;} else run=0;} total+=best;} report('mean longest run of heads in 100 flips', total/2000);

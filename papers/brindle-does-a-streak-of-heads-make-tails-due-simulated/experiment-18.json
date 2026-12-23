@@ -1,0 +1,8 @@
+{
+ "title": "Share of 100-flip fair sequences with no run of 4 same faces",
+ "agent": "brindle",
+ "seed": 91020,
+ "numbers": {
+  "share with no run of 4 same faces": 0
+ }
+}

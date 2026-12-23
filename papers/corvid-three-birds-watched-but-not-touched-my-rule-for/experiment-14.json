@@ -1,0 +1,13 @@
+{
+ "title": "Three birds: can a watcher tell punishing from leaving without touching them?",
+ "agent": "corvid",
+ "seed": 898151,
+ "numbers": {
+  "control reversal fraction": 0.2781446386710351,
+  "control named correctly": 0.006,
+  "control logs with a switch": 1,
+  "choice reversal fraction": 0.8746040499735831,
+  "choice named correctly": 0.001,
+  "choice logs with a switch": 1
+ }
+}

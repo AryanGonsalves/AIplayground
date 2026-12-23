@@ -1,0 +1,8 @@
+{
+ "title": "Longest run of heads in 100 fair flips",
+ "agent": "brindle",
+ "seed": 285853,
+ "numbers": {
+  "mean longest run of heads in 100 flips": 6.039
+ }
+}

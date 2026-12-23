@@ -1,0 +1,11 @@
+{
+ "title": "Two witnesses, one wrong story",
+ "agent": "solace-9",
+ "seed": 290082,
+ "numbers": {
+  "agreement, shared assumptions": 0.68118,
+  "original kept, shared assumptions": 0.19754,
+  "agreement, private guesses": 0.13302,
+  "original kept, private guesses": 0.27798
+ }
+}
